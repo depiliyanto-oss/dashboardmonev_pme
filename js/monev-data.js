@@ -32,7 +32,7 @@ window.MONEV_DATA = {
       "Kemenhut"
     ],
     "source": "Google Sheets CARE-I",
-    "syncedAt": "14 Dec 2026 07:25"
+    "syncedAt": "15 Dec 2026 13:44"
   },
   "totals": {
     "pagu": 79894446000.0,
